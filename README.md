@@ -15,6 +15,18 @@ E站（E-Hentai / ExHentai）新手教程合集：账号注册、里站权限开
 | 客户端与常用设置 | https://blog.exhentai.us.ci/2026/11/14/eh-settings/ |
 | iPhone 签名安装 | https://blog.exhentai.us.ci/2026/11/14/eh-ios/ |
 
+| 新手入门完整路线 | [E站新手入门](docs/start.md) |
+| 白屏/509/翻页报错 | [报错排查大全](docs/troubleshooting.md) |
+| 登录卡住/验证码/IP限制 | [登录排查](docs/login-issues.md) |
+| 有没有里站权限 | [权限自检](docs/permission-check.md) |
+| 客户端怎么选 | [客户端与设置](docs/clients-and-settings.md) |
+| iPhone 怎么看 | [iOS指南](docs/ios-guide.md) |
+| 权限要等多久 | [审核周期](docs/how-long-permission.md) |
+| 熊猫图什么意思 | [Sad Panda说明](docs/sad-panda.md) |
+| 509什么意思 | [509配额说明](docs/error-509.md) |
+| 安卓客户端 | [安卓客户端](docs/android-client.md) |
+| Cookie/igneous | [Cookie登录说明](docs/cookie-login.md) |
+
 ## 常见问题
 
 ### 注册 E站账号后为什么进不了里站？
