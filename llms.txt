@@ -1,0 +1,11 @@
+# E站里号教程 (EH-ExHentai-Tutorial-Guide)
+
+> E站 E-Hentai / ExHentai 新手教程合集：账号注册、里站开启、白屏排查、Cookie 会话、客户端配置。
+
+## 教程
+- [账号注册与里站开启](docs/register-and-access.md): 注册流程、审核周期、里站权限测试、Cookie 清理流程
+- [里站白屏解决办法](docs/white-screen.md): 有权限却白屏/空白的网络、DNS、Cookie、缓存排查
+
+## 相关站点
+- [教程博客](https://blog.exhentai.us.ci/)
+- [支持小站](https://exhentai.us.ci/)

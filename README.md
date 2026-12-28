@@ -1,71 +1,37 @@
-# 🌸 2026 最新 E站 (Eh/ExHentai) 账号注册与里站开启完整指南
+# E站里号教程：ExHentai 注册、里站开启与白屏解决（2026）
 
-> 💡 **小提示：**
-> 如果您在注册过程中遇到网络卡顿、IP 拦截或想省去繁琐的养号和审核等待时间，也可直接去我们的**[交流与支持小站](https://exhentai.us.ci/)**获取已配置好的高权重独享账号或 Cookie 数据。
+E站（E-Hentai / ExHentai）新手教程合集：账号注册、里站权限开启、白屏/熊猫图排查、Cookie 会话与客户端配置。所有教程统一维护在本仓库。
 
----
+## 教程目录
 
-## 📌 注册前核心须知
+| 问题 | 教程 |
+|---|---|
+| 怎么注册 E站账号、怎么进里站 | [账号注册与里站开启完整指南](docs/register-and-access.md) |
+| 有权限却白屏、空白、打不开 | [ExHentai 里站白屏解决办法](docs/white-screen.md) |
+| 新手入门主教程 | https://blog.exhentai.us.ci/2026/11/14/eh-start/ |
+| 常见报错排查（白屏/509/翻页） | https://blog.exhentai.us.ci/2026/11/14/eh-troubleshooting/ |
+| 登录卡住 / 验证码 / IP 限制 | https://blog.exhentai.us.ci/2026/11/14/eh-connect/ |
+| 里站权限自检 | https://blog.exhentai.us.ci/2026/11/14/eh-permission/ |
+| 客户端与常用设置 | https://blog.exhentai.us.ci/2026/11/14/eh-settings/ |
+| iPhone 签名安装 | https://blog.exhentai.us.ci/2026/11/14/eh-ios/ |
 
-在开始注册前，请注意以下几点环境与规则：
-1. **网络代理：** 建议使用纯净的欧美节点（避免多人共用污染 IP 导致直接拉黑）。
-2. **邮箱规则：** 只要用户名/邮箱未被注册过即可通过，**填写虚假邮箱也能成功注册**！
-3. **浏览器建议：** 强烈建议使用 Chrome、Edge 或 Firefox 浏览器的**无痕模式（Incognito Window）**操作。
+## 常见问题
 
----
+### 注册 E站账号后为什么进不了里站？
+新账号需要经过审核，平均 10~20 天，部分近一个月，审核通过没有邮件提醒，需自行按[权限测试步骤](docs/register-and-access.md)测试。
 
-## 🛠️ 第一步：前往官方注册页面
+### ExHentai 白屏是账号被封了吗？
+多数不是。白屏九成是网络链路、出口 IP 质量、DNS 或 Cookie 会话问题，按[白屏排查顺序](docs/white-screen.md)定位。
 
-1. 开启代理后，在浏览器无痕模式中打开官方论坛注册链接：`https://forums.e-hentai.org/index.php?act=Reg`
-2. 页面打开后，滑动到底部勾选同意服务条款，点击右下角 **“ Register”** 按钮提交。
+### 白屏和 509 是一回事吗？
+不是。509 是图片配额用完，白屏是访问/会话问题，处理方式不同。
 
-<img width="877" height="568" alt="同意注册协议" src="https://github.com/user-attachments/assets/920cde94-91f7-4852-be73-c91782352a29" />
+### Cookie 三个值能发给别人帮忙看吗？
+不能。`ipb_pass_hash` 等同密码，发给任何第三方等于交出账号。
 
----
+## 相关站点
 
-## 🛠️ 第二步：填写账户注册信息
+- 教程博客：https://blog.exhentai.us.ci/
+- 现成里号与支持小站：https://exhentai.us.ci/
 
-按照页面提示，依序填写以下字段即可完成注册（无需填写生日）：
-
-* **Username（用户名）：** 登录网站使用的账号，**注意不能与他人重复**。
-* **Display Name（昵称）：** 在画廊或论坛公开显示的名称，**同样不能与他人重复**。
-* **Password / Confirm Password（密码与重复密码）：** 设置你的登录密码，并在下方再次输入确认。
-* **Email / Confirm Email（邮箱与重复邮箱）：** 填入未被使用的邮箱并重复确认（支持虚假邮箱，切勿使用 QQ 邮箱）。
-* **Security Code（安全验证码）：** 按照右侧图片提示输入对应字符。
-
-<img width="938" height="666" alt="填写注册表单" src="https://github.com/user-attachments/assets/3374350d-fe00-4a83-9857-82a243741cab" />
-
----
-
-## ⏳ 第三步：等待后台审核（关键周期）
-
-1. 注册提交并成功登录表站（`e-hentai.org`）后，新账号并不能直接进里站。
-2. **审核机制：** E站新用户需要经过后台人工/机制审核，平均周期在 **10 ~ 20 天左右**（部分用户可能需要近一个月）。
-3. **注意：** 审核通过后**没有任何邮件提醒**，需要用户自行去里站进行权限测试。
-
----
-
-## 🔍 第四步：里站权限测试与 Cookie 排查法（重中之重！）
-
-当等待一段时间后，如何测试账号是否已获得里站（ExHentai）权限？请严格按照以下“清除 Cookie 流程”测试，否则会陷入死循环：
-
-### 1. 为什么必须先清除 Cookie？
-> 里站（`https://exhentai.org`）在访问失败时（如遇到白屏或无效 IP），会强制在浏览器写入一组代表“非法用户”的 Cookie 缓存。如果不删缓存直接再次测试，服务器会直接跳过校验拦截并继续返回白屏！
-
-### 2. 标准测试步骤：
-1. **清除 Cookie 数据：** 访问里站出现白屏时，点击浏览器网址栏旁边的“小图标”，找到并清除 `exhentai.org` 的所有 Cookie 及站点数据。（手机或 APP 端如果不确定，可以直接清除浏览器的全部浏览数据）。
-<img width="389" height="429" alt="image" src="https://github.com/user-attachments/assets/9ec8da51-19a7-4e9e-8867-e3b5b98b0e8c" />
-<img width="627" height="468" alt="image" src="https://github.com/user-attachments/assets/25ed7938-361a-49b0-8d57-934a37d0027f" />
-
-2. **登录表站：** 确保先访问论坛（`https://forums.e-hentai.org/`）并处于正常登录状态。
-3. **重新访问里站：** 新建标签页，再次访问 `https://exhentai.org`：
-   * **如果依然白屏/熊猫图：** 说明账号权限尚在审核中，或者当前 IP 代理不合格，请过几天再试。
-   * **如果成功进入里站：** 恭喜！新世界的大门已经打开。
-
----
-
-## 🌐 相关资源与获取支持
-
-注册及配置过程中遇到任何问题，欢迎访问：
-
-👉 **[点击进入 E次元技术支持小站](https://exhentai.us.ci/)**
+*请勿在 Issue 中提交密码、Cookie 或账号会话信息。*
